@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Clubs Info</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        text-align: center;
+        background-color: lightblue;
+    }
+   h1 , h3 {
+        color: beige;
+        background-color: darkcyan;
+    }
+    select, button {
+        padding: 10px;
+        margin-top: 10px;
+        font-size: 16px;
+    }
+    pre {
+        background-color: #ecf0f1;
+        padding: 15px;
+        border-radius: 5px;
+    }
+     ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+ background-color: darkcyan;
+  position: sticky;
+  top: 0;
+}
+
+    ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+ background-color: darkcyan;
+  position: sticky;
+  top: 0;
+}
+
+ul li {
+  float: right;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+   background-color: lightblue;
+}
+h4 {
+  color: white;
+  text-align: left;
+  padding-left: 10px;
+  float: left;
+}
+
+</style>
+<body>
+    <ul>
+  <h4>School Information</h4>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="survey.html">School Clubs Information</a></li>
+  <li><a href="calcu.html">Student Grade Calculator</a></li>
+</ul>
+    <h1>School Clubs Information</h1>
+
+    <h3>Select a Club</h3>
+     <select id="club_select" py-change="show_club_info"> <!-- py-change is like py-click but instead of clicking, it triggers when the selection changes. -->
+        <option value="">--Choose a club--</option> 
+        <option value="Marching Band">Marching Band</option>
+        <option value="Glee Club">Glee Club</option>
+        <option value="Dance Club">Dance Club</option>
+        <option value="Math Club">Math Club</option>
+        <option value="Science Club">Science Club</option>
+        <option value="Communications Arts Club">Communications Arts Club</option>
+        <option value="COCC">COCC</option>
+        <option value="Social Science Club">Social Science Club</option>
+        <option value="Volleyball Varsity">Volleyball Varsity</option>
+        <option value="Basketball Varsity">Basketball Varsity</option>
+    </select>
+    <br><br>
+    <h3>Club Details</h3>
+    <pre id="output"></pre>
+
+    <script type="py" src="surb.py"></script>
+</body>
+</html>
+
